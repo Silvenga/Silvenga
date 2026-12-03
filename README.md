@@ -2,7 +2,7 @@
 
 My name is Mark, a DevOps fanatic and passionate about crafting beautiful code!
 
-Professionally I'm a software engineer, working with everything from Ceph and Kubernetes to .NET and React. In my free-time I'm learning CAD and enjoying 3D-printing.
+Professionally I'm a software engineer, working with everything from Ceph and Kubernetes to Rust and React. In my free-time I'm learning CAD, enjoying 3D-printing, and taking pictures of my dogs.
 
 ## Links
 
