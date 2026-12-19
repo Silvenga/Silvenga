@@ -11,4 +11,4 @@ Professionally I'm a software engineer, working with everything from Ceph and Ku
 
 ## Profile Overview
 
-[![Profile Stats](https://github-readme-stats.vercel.app/api/?username=Silvenga&count_private=true&show_icons=true&disable_animations=true)](https://github.com/Silvenga)
+[![Profile Stats](https://github-stats.service.garland.silvenga.com/api?username=Silvenga&show_icons=true&disable_animations=true)](https://github.com/Silvenga)
